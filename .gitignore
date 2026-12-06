@@ -1,0 +1,36 @@
+# ── Datos: nunca se suben datos reales ──────────────────────────────
+*.csv
+*.pkl
+*.parquet
+*.log
+*_log.txt
+log_modelos.txt*
+# Excel: solo se versionan los de ejemplo
+*.xlsx
+*.xlsm
+!config/reglas_limpieza_ejemplo.xlsx
+
+# Salidas que genera el pipeline
+salida_demo/
+1. Resultados/
+DatosCSV/
+json modelos/
+cache/
+dashboard/
+Agente/
+datos_sinteticos/*.xlsx
+
+# Plantilla de SAP Analysis for Office y homologación reales (contienen datos de conexión)
+Plantilla*.xlsx
+HomologarGeneral*.xlsx
+
+# Python / Jupyter / build
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+build/
+dist/
+*.spec
+.venv/
+venv/
+.env
