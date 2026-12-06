@@ -1,0 +1,6 @@
+# Extractor de SAP BW (Analysis for Office). Solo Windows, con Excel y el complemento AfO instalados.
+-r requirements.txt
+pywin32>=306
+psutil>=5.9
+pywinauto>=0.6.8
+pyinstaller>=6.0   # para construir el ejecutable (construir_exe.bat)

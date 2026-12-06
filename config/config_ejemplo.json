@@ -1,0 +1,75 @@
+{
+  "plantilla": "3. Configuración/Plantilla AfO.xlsx",
+  "homologacion": "3. Configuración/homologacion_ejemplo.xlsx",
+  "carpeta_salida": "1. Resultados",
+  "anio_inicio_base": 2026,
+  "datasource": "DS_1",
+  "cliente": "000",
+  "idioma": "ES",
+  "version": "0",
+  "servicio_credencial": "SAP_BW_EJEMPLO",
+  "var_periodo": "Ejercicio/Período (intervalo)",
+  "var_version": "Versiones (Opcional)",
+  "var_division": "División Financiera (varios valores)",
+  "botones_aceptar": [
+    "ok",
+    "aceptar",
+    "continuar"
+  ],
+  "botones_cerrar_si_unico": [
+    "cerrar",
+    "close"
+  ],
+  "firmas_dialogo_error": [
+    "portapapeles",
+    "fichero de log",
+    "clipboard",
+    "log file"
+  ],
+  "prefijo_nodo": "NODO",
+  "elementos_incluir": [
+    "Materiales",
+    "Servicios de Terceros"
+  ],
+  "texto_sin_homologar": "Sin homologar",
+  "tipo_ceco_por_defecto": "Servicios",
+  "tramos_categoria": [
+    [
+      100,
+      "Muy bajo"
+    ],
+    [
+      500,
+      "Bajo"
+    ],
+    [
+      1000,
+      "Medio"
+    ],
+    [
+      6000,
+      "Medio alto"
+    ],
+    [
+      20000,
+      "Alto"
+    ],
+    [
+      1000000,
+      "Muy alto"
+    ],
+    [
+      1e+18,
+      "Super Alto"
+    ]
+  ],
+  "historico": "Sistema/Insumos/historico_raw.csv",
+  "reglas_limpieza": "3. Configuración/reglas_limpieza.xlsx",
+  "nombre_limpios": "datos_limpios.csv",
+  "nombre_extraido": "datos_extraidos_sin_limpiar.csv",
+  "subcarpeta_datos": "DatosCSV",
+  "generar_dashboard": true,
+  "carpeta_modelos": "Sistema/Modelos",
+  "modelos_en_paralelo": true,
+  "generar_tablas_agente": true
+}
